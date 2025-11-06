@@ -1,0 +1,76 @@
+# Supabase Configuration
+SUPABASE_URL=your_supabase_url_here
+SUPABASE_KEY=your_supabase_anon_key_here
+
+# Logging Configuration
+LOG_LEVEL=INFO
+LOG_FILE=funding_parser.log
+
+# Parsing Configuration
+PARSING_INTERVAL=900  # 15 minutes in seconds
+
+# Database Configuration
+BATCH_SIZE=100
+MAX_RETRIES=3
+RETRY_DELAY=5
+
+# Request Configuration
+REQUEST_TIMEOUT=30
+
+# Exchange-specific configurations
+# Binance
+BINANCE_ENABLED=true
+BINANCE_API_VERSION=v1
+
+# Bybit
+BYBIT_ENABLED=true
+BYBIT_API_VERSION=v5
+
+# Hyperliquid
+HYPERLIQUID_ENABLED=true
+
+# Gate.io
+GATEIO_ENABLED=true
+
+# MEXC
+MEXC_ENABLED=true
+
+# Lighter
+LIGHTER_ENABLED=true
+
+# Drift Protocol
+DRIFT_PROTOCOL_ENABLED=true
+
+# Extended
+EXTENDED_ENABLED=true
+
+# Paradex
+PARADEX_ENABLED=false  # No public API
+
+# Pacifica
+PACIFICA_ENABLED=false  # No public API
+
+# Vest
+VEST_ENABLED=true
+
+# Hibachi
+HIBACHI_ENABLED=false  # No public API
+
+# Aster DEX
+ASTER_DEX_ENABLED=false  # No public API
+
+# Vertex Protocol
+VERTEX_PROTOCOL_ENABLED=true
+
+# Ostium
+OSTIUM_ENABLED=true
+RPC_URL=your_rpc_url_here  # Required for Ostium SDK
+
+# Backpack
+BACKPACK_ENABLED=true
+
+# EdgeX
+EDGEX_ENABLED=false  # No public API, use scraper
+
+# Drift
+DRIFT_ENABLED=true
